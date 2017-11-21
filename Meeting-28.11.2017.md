@@ -49,7 +49,7 @@ SSD mit Triple Net verstehen und anwenden können
 * Crawler anschmeißen
 * Labeln 
     * Bilder aus dem letzten Jahr
-        * Theresa: Siegessäule, Branburgtor
+        * Theresa: Siegessäule, Branburgertor
         * Nils: Rotes Rathaus, Reichstag, Berliner Dom
         * Paul: Fernsehturm, Funkturm
         * Siegfried: None
