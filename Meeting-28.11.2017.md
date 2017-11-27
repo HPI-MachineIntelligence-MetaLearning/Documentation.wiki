@@ -20,15 +20,15 @@
     * Related Work
         * Siamese Network
 
-**2. Tasks bis 28.11**
+***1.2. Tasks bis 28.11***
 * Trainieren:
     * Iterator auf Multiprocessing umstellen
     * Diagramm erstellen
     * Training/Split 50/50
 
-**3. Allgemein**
+**2. Allgemein**
 
 
-**4. Next Steps**
+**3. Next Steps**
 
 
