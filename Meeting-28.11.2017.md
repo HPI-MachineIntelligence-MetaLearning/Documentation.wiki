@@ -9,8 +9,7 @@
     * erstes Training wurde gestartet
     * 2 Datensets für Training & Test Daten? Worauf müssen wir achten? 
         * Zur Zeit 50/50
-        * Training 70/30, 80/20, RandomShuffle
-        * 
+        * Training 70/30, 80/20, RandomShuffle 
 
     ![image](https://user-images.githubusercontent.com/11944656/33318955-fa06ea92-d43c-11e7-86d3-637bd8253d78.png)
 
