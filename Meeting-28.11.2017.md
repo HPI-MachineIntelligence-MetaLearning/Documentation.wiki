@@ -7,6 +7,10 @@
     * erstes Training läuft
     * 2 Datensets für Training & Test Daten? Worauf müssen wir achten? 
         * Zur Zeit 50/50
+
+
+    ![image](https://user-images.githubusercontent.com/11944656/33318955-fa06ea92-d43c-11e7-86d3-637bd8253d78.png)
+
 * Triple Net in SDD:
     * Punkt zum einfügen von Triple Net gefunden
     * Wie können wir die letzten Layer vom Model cutten?
