@@ -1,7 +1,7 @@
 **1. Präsentation Feedback**
 
 * overall ganz gut -  überdurchschnittlich
-* YOLO hätte man erwähnen sollen
+* YOLO hätten wir erwähnen sollen für SSD
 * Paul hat sehr viele Fragen gestellt!
 
 **2. Update**
