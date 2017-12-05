@@ -10,3 +10,4 @@ Here you will find all information about the 'Building Detection' project in the
     + [14.11.2017](https://github.com/HPI-MachineIntelligence-MetaLearning/Documentation/wiki/Meeting-14.11.2017)
     + [21.11.2017](https://github.com/HPI-MachineIntelligence-MetaLearning/Documentation/wiki/Meeting-21.11.2017)
     + [28.11.2017](https://github.com/HPI-MachineIntelligence-MetaLearning/Documentation/wiki/Meeting-28.11.2017)
+    + [05.12.2017](https://github.com/HPI-MachineIntelligence-MetaLearning/Documentation/wiki/Meeting-05.12.2017)
