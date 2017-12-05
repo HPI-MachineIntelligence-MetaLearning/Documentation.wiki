@@ -21,6 +21,10 @@
 * Semi-Autonomes Labeln bauen wäre sinnvoll fürs Model (als Teilergebnis gut!)
 * Framework bauen, Model speichern, Loss Function ausbauen etc. (zur Zeit nur im Notebook)
 * Den Bilder Ausstausch mit anderer Gruppe weiter führen!
+* anderen Feature Extrator als VGG verwenden -> ResNet ausprobieren
+* Wie sieht der ConvLayer for dem TripleNet aus - Wie sollen die Feature aussehen? 
+    * Linear/Fully Conected Layer
+    * keine Feature Map sondern Vector dann
 
 
 
