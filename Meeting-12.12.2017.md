@@ -20,4 +20,8 @@
     * können es aber ausprobieren!
 * Iterationen starten super hoch und gehen auf 0,09 runter (machen nichts mehr, Prozesser Auslastung ist 0)
     * Atop (Disk-Usage) anschauen
+* Semi-Automated Labeling funktioniert 
+* Diagramm mit Trainings Rate
+* SSD Vorstellung: 2 Loss Functions, LocLoss lassen wir, ConvLoss mit TripleLoss austauschen (ConvLoss aufpassen: Anzahl der KLassen werden predicted, wir wollen es in einem hochdimensionalen Raum machen --> letzten Layer größer machen)
+
 
