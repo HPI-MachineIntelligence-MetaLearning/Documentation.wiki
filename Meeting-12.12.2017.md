@@ -20,9 +20,14 @@
     * können es aber ausprobieren!
 * Iterationen starten super hoch und gehen auf 0.09 runter (machen nichts mehr, Prozesser Auslastung ist 0)
     * Atop (Disk-Usage) anschauen
+* Pillow
 * Semi-Automated Labeling funktioniert 
 * Diagramm mit Trainings Rate
 * SSD Vorstellung: 2 Loss Functions, LocLoss lassen wir, ConvLoss mit TripleLoss austauschen (ConvLoss aufpassen: Anzahl der KLassen werden predicted, wir wollen es in einem hochdimensionalen Raum machen --> letzten Layer größer machen)
 
 * Andere Gruppe: 2 verschiedene Netwerke (1 SSD für detection & bboxes & rauscroppen, 1 für training)
 
+**3. Next Steps**
+* SSD Bild mit Bounding Boxes und Classification Ergebnissen (mehreren Klassen und Bildern, Bboxen & Labeln)
+* Triple Net einbauen
+* Loss ist interessant, wie der sich entwickelt (Evaluater Bauen (Chainer extension) der bekommt das gleiche wie fürs trainieren, evaluiert pro Epoche, ValidationSet als Evaluater --> extra Loc zum plotten)
