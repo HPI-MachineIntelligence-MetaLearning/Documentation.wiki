@@ -1,4 +1,4 @@
-**1. Update**
+**1. Vorbereitung**
 
 * Fragen:
     * Cropping und Distortion rausnehmen?
@@ -11,3 +11,13 @@
     * Repo für Notebooks Code
     * Architektur sinnvoll gebaut (Triple Loss könnte man nun anfangen)
     * Semi-Automated Labeling 
+
+**2. Update**
+* Repo für Notebooks Code
+* Multiprocessing funktioniert noch immer nicht
+   * im Code von ChainerCV
+* Overfitting wenn wir Cropping und Distortion rausnehmen
+    * können es aber ausprobieren!
+* Iterationen starten super hoch und gehen auf 0,09 runter (machen nichts mehr, Prozesser Auslastung ist 0)
+    * Atop (Disk-Usage) anschauen
+
