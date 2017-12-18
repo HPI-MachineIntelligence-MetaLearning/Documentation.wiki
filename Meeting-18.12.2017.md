@@ -2,7 +2,10 @@
 
 * Train/Test Split 80/20, random subsampeling auf specific ratio 
     * wir gehen nicht auf die Verteilung der Labels im Training/Test Split ein
+    * Next Steps: MNIST
 * Wie viele Bilder haben wir je Klasse?
 * Tripple Loss: Ohne Localization einfach, aber sinnvoll?
     * mit Localization keine Ahnung? (was passiert wenn in deinem Batch kein Tripple drin ist?)
 * Aktueller Stand zum Semi-Automated Labeling
+    * Frontend (next Steps): Save / Edit Button, Batch ans Backend (preloading), Label richtig anzeigen, mehrere BBoxes anzeigen
+    * Backend: Batch Labeling
