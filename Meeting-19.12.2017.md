@@ -7,7 +7,9 @@
     * mit Localization keine Ahnung? (was passiert wenn in deinem Batch kein Tripple drin ist?)
 * Aktueller Stand zum Semi-Automated Labeling
     * Frontend: 
-        - [ ] Save / Edit Button
+        - [ ] Save Bounding Boxes & Labels
+        - [ ] Edit Bounding Boxes & Labels
+        - [ ] Automatisch einen Ordner auswählen und nach und nach Bboxes nachladen im Batch
         - [x] Batch ans Backend (preloading)
         - [x] Label richtig anzeigen
         - [x] mehrere BBoxes anzeigen
