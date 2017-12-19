@@ -6,5 +6,9 @@
 * Tripple Loss: Ohne Localization einfach, aber sinnvoll?
     * mit Localization keine Ahnung? (was passiert wenn in deinem Batch kein Tripple drin ist?)
 * Aktueller Stand zum Semi-Automated Labeling
-    * Frontend (next Steps): Save / Edit Button, Batch ans Backend (preloading), Label richtig anzeigen, mehrere BBoxes anzeigen
+    * Frontend (next Steps): 
+        - [ ] Save / Edit Button
+        - [x] Batch ans Backend (preloading)
+        - [x] Label richtig anzeigen
+        - [x] mehrere BBoxes anzeigen
     * Backend: Batch Labeling
