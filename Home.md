@@ -1,4 +1,4 @@
-# Welcome to the Documentation wiki!
+# Welcome to the Documentation Wiki!
 
 Here you will find all information about the 'Building Detection' project in the course 'Machine Intelligence with Deep Learning WS17/18'.
 
