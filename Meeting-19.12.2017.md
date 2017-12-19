@@ -1,4 +1,4 @@
-## Update:
+**1. Vorbereitung 18.12.2017**
 
 * Train/Test Split 80/20, random subsampeling auf specific ratio 
     * wir gehen nicht auf die Verteilung der Labels im Training/Test Split ein
@@ -14,3 +14,12 @@
         - [x] Loading Animation
     * Backend: 
         - [x] Batch Labeling
+
+**2. Update**
+* Semi Automated Labeling sieht gut aus
+* Zu wenig Bilder in manchen Klassen 
+* Training/Test Split verbessern
+* matplot ist nicht gut --> pillow ausprobieren
+* TrippleLoss: Loc Function geht auf ein Bild, die andere auf ein Sample --> Wie kann man die vereinen? 
+    * man läuft so lange bis man ein sample hat (Problem: min. 10 Iterationen nur Localazation Loss, Backprop könnte das überschreiben)
+    * Zusammenführen, min. immer 10 Bilder im Batch -> Sample kann gebaut werden, Distanzen berechnen, konstate Batch für Localasation Funktion --> an Model übergeben
