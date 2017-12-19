@@ -11,5 +11,6 @@
         - [x] Batch ans Backend (preloading)
         - [x] Label richtig anzeigen
         - [x] mehrere BBoxes anzeigen
+        - [x] Loading Animation
     * Backend: 
         - [x] Batch Labeling
