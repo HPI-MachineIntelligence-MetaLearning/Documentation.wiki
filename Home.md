@@ -5,8 +5,10 @@ Here you will find all information about the 'Building Detection' project in the
 # Table Of Contents
 
 + Meeting Protocols
-    + [07.11.2017](https://github.com/HPI-MachineIntelligence-MetaLearning/Documentation/wiki/Meeting-07.11.2017)
-    + [14.11.2017](https://github.com/HPI-MachineIntelligence-MetaLearning/Documentation/wiki/Meeting-14.11.2017)
-    + [21.11.2017](https://github.com/HPI-MachineIntelligence-MetaLearning/Documentation/wiki/Meeting-21.11.2017)
-    + [28.11.2017](https://github.com/HPI-MachineIntelligence-MetaLearning/Documentation/wiki/Meeting-28.11.2017)
-    + [05.12.2017](https://github.com/HPI-MachineIntelligence-MetaLearning/Documentation/wiki/Meeting-05.12.2017)
+    + [07.11.2017](https://github.com/HPI-MachineIntelligence-MetaLearning/Documentation/wiki/Meeting-2017.11.07)
+    + [14.11.2017](https://github.com/HPI-MachineIntelligence-MetaLearning/Documentation/wiki/Meeting-2017.11.14)
+    + [21.11.2017](https://github.com/HPI-MachineIntelligence-MetaLearning/Documentation/wiki/Meeting-2017.11.21)
+    + [28.11.2017](https://github.com/HPI-MachineIntelligence-MetaLearning/Documentation/wiki/Meeting-2017.11.28)
+    + [05.12.2017](https://github.com/HPI-MachineIntelligence-MetaLearning/Documentation/wiki/Meeting-2017.12.05)
+    + [12.12.2017](https://github.com/HPI-MachineIntelligence-MetaLearning/Documentation/wiki/Meeting-2017.12.12)
+    + [19.12.2017](https://github.com/HPI-MachineIntelligence-MetaLearning/Documentation/wiki/Meeting-2017.12.19)
