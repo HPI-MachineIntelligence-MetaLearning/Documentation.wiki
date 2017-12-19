@@ -22,4 +22,7 @@
 * matplot ist nicht gut --> pillow ausprobieren
 * TrippleLoss: Loc Function geht auf ein Bild, die andere auf ein Sample --> Wie kann man die vereinen? 
     * man läuft so lange bis man ein sample hat (Problem: min. 10 Iterationen nur Localazation Loss, Backprop könnte das überschreiben)
-    * Zusammenführen, min. immer 10 Bilder im Batch -> Sample kann gebaut werden, Distanzen berechnen, konstate Batch für Localasation Funktion --> an Model übergeben
+    * Zusammenführen, min. immer 10 Bilder im Batch --> Sample kann gebaut werden, Distanzen berechnen, konstate Batch für Localasation Funktion --> an Model übergeben
+    * --> Ausprobieren! 
+    * Wie oft optimieren wir mit TrippleLoss? 
+    * Wenn TrippleLoss läuft die anderen Teile es Networks nicht laufen lassen (Stop Backprop)
