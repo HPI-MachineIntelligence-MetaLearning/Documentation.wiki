@@ -28,3 +28,21 @@
     * --> Ausprobieren! 
     * Wie oft optimieren wir mit TrippleLoss? 
     * Wenn TrippleLoss läuft die anderen Teile es Networks nicht laufen lassen (Stop Backprop)
+
+
+Nils:
+- XML Parsing, Preprocessing 
+- Open CV
+
+Paul:
+- Weighted Tripple Loss mit Localization
+- ? Welche Layer davor ?
+
+Theresa:
+- XML export
+- Frontend
+- BBox Verteilung per Klasse
+
+Siegfried:
+- kernel für color space transform (pillow maybe?)
+
