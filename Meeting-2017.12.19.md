@@ -41,8 +41,8 @@ Paul:
 Theresa:
 - XML export
 - Frontend
-- BBox Verteilung per Klasse
 
 Siegfried:
 - kernel für color space transform (pillow maybe?)
+- BBox Verteilung per Klasse
 
