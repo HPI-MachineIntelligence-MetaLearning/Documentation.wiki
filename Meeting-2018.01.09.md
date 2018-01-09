@@ -1,0 +1,9 @@
+**1. Update**
+* Datunaustausch mit der anderen Gruppe
+* QRKernel Launch failed  -> Multiprocess Iterator geht nicht
+    * Color Convertion rausnehmen, Auswirkungen anschauen
+    * Single Process Iterator geht
+* Semi-Autmated Labeling funktioniert fast
+* Triple-Loss:
+    * 3D Matrix als Result -> auseinander ziehen, groupen beim label (theoretisch)
+    * 
