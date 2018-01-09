@@ -6,4 +6,4 @@
 * Semi-Autmated Labeling funktioniert fast
 * Triple-Loss:
     * 3D Matrix als Result -> auseinander ziehen, groupen beim label (theoretisch)
-    * 
+    * [PAUL TBC]
