@@ -6,4 +6,10 @@
 * Semi-Autmated Labeling funktioniert fast
 * Triple-Loss:
     * 3D Matrix als Result -> auseinander ziehen, groupen beim label (theoretisch)
-    * [PAUL TBC]
+    * [PAUL tbc]
+
+**2.Next Steps**
+* Labeln
+* Daten von der anderen Gruppe
+* None ist schwierig -> treshold für confidence, None aus training rausnehmen
+* Semi-Automated Labeling fertig bauen (XML?)
