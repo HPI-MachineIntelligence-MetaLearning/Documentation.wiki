@@ -18,4 +18,4 @@
     * Pretrained Model laden (beim Laden (macht mehr Sinn) oder Speichern überschreiben)
     * --> Parameter beim Laden (strict = false) dann kann der Layer geladen werden 
     * Evaluieren ob Triple Loss besser ist
-* Präsentation vorbereiten
+* Präsentation vorbereiten - Freitag 19.1.2018 10:30
