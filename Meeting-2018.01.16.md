@@ -1,12 +1,12 @@
 **1. Update**
 
 * Triple Loss:
-    * Läuft aber trainiert nicht weil irgendwann "None"
+    * Läuft aber trainiert nicht weil irgendwann "NaN"
     * pretrained Model laden funktioniert nicht weil wir die Architektur ändern
     * kurze Erklärung
     * next Steps: 
         * Triple Loss Fixen
-        * Auf GPU laufen zu bringen (ohne Nils Hack)
+        * Auf GPU zum laufen zu bringen (ohne Nils Hack)
         * Pretrained Model laden (beim Laden (macht mehr Sinn) oder Speichern überschreiben)
         * Evaluieren ob Triple Loss besser ist
 
