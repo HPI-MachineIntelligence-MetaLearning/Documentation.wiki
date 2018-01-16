@@ -4,10 +4,10 @@
     * Läuft aber trainiert nicht weil irgendwann "None"
     * pretrained Model laden funktioniert nicht weil wir die Architektur ändern
     * kurze Erklärung
-    * next Week: 
+    * next Steps: 
         * Triple Loss Fixen
-        * auf GPU laufen zu bringen (ohne Nils Hack)
-        * pretrained Model laden
+        * Auf GPU laufen zu bringen (ohne Nils Hack)
+        * Pretrained Model laden (beim Laden (macht mehr Sinn) oder Speichern überschreiben)
         * Evaluieren ob Triple Loss besser ist
 
 * Google Paper die auch Triple Loss auf SSD
