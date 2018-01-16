@@ -15,3 +15,6 @@
     * Brandenburger Tor ziemlich gute accuracy
     * Average Precision für jede Klasse & Loss Funktion Diagramm
 
+**2. Next Steps**
+
+**3. Präsentation**
