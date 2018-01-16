@@ -8,6 +8,7 @@
         * Triple Loss Fixen
         * Auf GPU zum laufen zu bringen (ohne Nils Hack)
         * Pretrained Model laden (beim Laden (macht mehr Sinn) oder Speichern überschreiben)
+            * --> parameter beim laden (strict = false) dann kann der Layer geladen werden 
         * Evaluieren ob Triple Loss besser ist
 
 * Google Paper die auch Triple Loss auf SSD
