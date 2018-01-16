@@ -15,6 +15,8 @@
 * Training lief durch auf balazierten Trainingsset (100 Examples je Klasse) 
     * Brandenburger Tor ziemlich gute accuracy
     * Average Precision für jede Klasse & Loss Funktion Diagramm
+    * Relative große Schwankungen bei Klassen
+    * 120k Iterationen, 53h
 
 **2. Next Steps**
 
