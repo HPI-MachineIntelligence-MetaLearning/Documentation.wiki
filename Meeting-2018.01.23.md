@@ -1,0 +1,9 @@
+**1. Update**
+
+* Triple Loss:
+    * Kompliliert auf CPU & GPU
+    * Performance Evaluierung (geringe Batch Size)
+* Semi-Autonomous Labeling läuft
+* Präsentation Template vorstellen
+* Next Week: Img Labeling
+* Problem: keine freie GPU
