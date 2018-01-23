@@ -6,4 +6,4 @@
 * Semi-Autonomous Labeling läuft
 * Präsentation Template vorstellen
 * Next Week: Img Labeling
-* Problem: keine freie GPU
+* Problem: keine freie GPU --> Präsentation verschieben?
